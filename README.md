@@ -382,6 +382,7 @@
 ### 图片视频处理工具
 
 - [Tinypng](https://tinypng.com/) - 图片压缩工具
+- [SharkFoto JPEG Compressor](https://sharkfoto.com/free-tools/image/jpeg-compressor/) - 免费的浏览器内 JPEG 压缩工具，可调节质量以减小文件大小，无需注册。
 - [tiny-img](https://tiny-img.com/webp/) - PNG、JPG 格式压缩并转换为 WEBP
 - [在线 AI 抠图工具](https://removebg.one/)
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - 免费开源 AI 图像放大器

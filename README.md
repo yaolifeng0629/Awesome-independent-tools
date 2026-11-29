@@ -313,6 +313,7 @@
 - [webpagetest](https://www.webpagetest.org/) - (免费) 网站速度测试
 - [gtmetrix](https://gtmetrix.com/) - (免费) 网站速度测试
 - [PageGuard](https://pageguard.org) - (免费) 网站健康扫描工具，一键检测 SEO、无障碍性（ADA/WCAG）、性能和最佳实践，AI 驱动的优化建议，支持自动监控告警
+- [StorePolicyCheck](https://storepolicycheck.com/zh) - 免后台授权的 Shopify 独立站 Google Merchant Center 22 项虚假陈述、变体价格结构化数据与 500×500 商品图一致性检测工具
 - [Sentry](https://sentry.io/welcome/) - 免费额度应该是够用的，同样也有开源 版本。
 - [Locust](https://locust.io/) - 一个开源的负载测试工具。
 - [chinaz](https://tool.chinaz.com/) - 多种集合站长工具

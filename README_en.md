@@ -307,6 +307,7 @@ Thank you to our sponsors for supporting this project!
 - [17ce](https://www.17ce.com/) - (Free) Website speed test.
 - [webpagetest](https://www.webpagetest.org/) - (Free) Website speed test.
 - [gtmetrix](https://gtmetrix.com/) - (Free) Website speed test.
+- [StorePolicyCheck](https://storepolicycheck.com) - Read-only Shopify storefront verifier for Google Merchant Center policy consistency, variant JSON-LD pricing, and 500x500 product image compliance.
 - [Sentry](https://sentry.io/welcome/) - Free tier should be sufficient, also has an open-source version.
 - [Locust](https://locust.io/) - An open-source load testing tool.
 - [chinaz](https://tool.chinaz.com/) - A collection of various webmaster tools.

@@ -374,6 +374,7 @@ Thank you to our sponsors for supporting this project!
 ### Media Processing Tools
 
 - [Tinypng](https://tinypng.com/) - Image compression tool.
+- [SharkFoto JPEG Compressor](https://sharkfoto.com/free-tools/image/jpeg-compressor/) - Free browser-based JPEG compressor with adjustable quality. No account required.
 - [tiny-img](https://tiny-img.com/webp/) - Compress PNG, JPG formats and convert to WEBP.
 - [Online AI Background Removal Tool](https://removebg.one/)
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.

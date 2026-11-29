@@ -378,6 +378,7 @@ Thank you to our sponsors for supporting this project!
 - [Online AI Background Removal Tool](https://removebg.one/)
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
+- [TinyGIF](https://tinygif.app) - Browser-based GIF and emote tools that process files locally, with no upload.
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
 
 ### Screen Recording

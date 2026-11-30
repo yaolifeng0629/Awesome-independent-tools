@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [TransferPricingSheet (oecd-irc482-transfer-pricing-iqr-cli)](https://github.com/hanzili/oecd-irc482-transfer-pricing-iqr-cli) - 零依赖离线 Node.js 命令行工具（MIT 开源），支持跨境业务 IRC §482 / OECD 转让定价四分位区间（IQR）、中位数调整、管理费分摊及 22 国 CbCR 门槛审计
 
 <a name="contribute"></a>
 

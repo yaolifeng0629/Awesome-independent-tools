@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [TransferPricingSheet (oecd-irc482-transfer-pricing-iqr-cli)](https://github.com/hanzili/oecd-irc482-transfer-pricing-iqr-cli) - Zero-dependency offline Node.js CLI (MIT) for cross-border IRC §482 & OECD transfer pricing interquartile range (IQR) quartiles, median true-up, management fee pools, and 22-country CbCR thresholds.
 
 <a name="contribute"></a>
 

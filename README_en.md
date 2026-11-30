@@ -309,6 +309,7 @@ Thank you to our sponsors for supporting this project!
 - [gtmetrix](https://gtmetrix.com/) - (Free) Website speed test.
 - [Sentry](https://sentry.io/welcome/) - Free tier should be sufficient, also has an open-source version.
 - [Locust](https://locust.io/) - An open-source load testing tool.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website monitoring for availability, response times, TLS and domain expiry, with public status pages.
 - [chinaz](https://tool.chinaz.com/) - A collection of various webmaster tools.
 - [OHTTPS](https://www.ohttps.com?invitationCode=17xk289exdm09d43) - Free HTTPS certificates, automatic updates, and deployment.
 - [acme.sh](https://github.com/acmesh-official/acme.sh) - One-click generation of free SSL certificates.

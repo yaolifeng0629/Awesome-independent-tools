@@ -118,6 +118,7 @@ Thank you to our sponsors for supporting this project!
 - [Opensaas](https://github.com/wasp-lang/open-saas/) - (Free) Built with React + Node.js, integrated with login, payment (Stripe), email, and AI features.
 - [Shipfast](https://shipfa.st/) - (Paid) Built with Next.js, integrated with login, payment (Stripe), email, and AI features.
 - [SupaStarter](https://supastarter.dev) - (Paid) Offers both Next.js and Nuxt templates, feature-rich.
+- [Zelo](https://github.com/JinPen-G/Zelo) - (Free, MIT) NestJS and React SaaS foundation with multi-tenancy, role permissions, subscriptions, and pluggable business cores.
 - [SaaS-Boilerplate](https://react-saas.com/) - An open-source SaaS template, perfect for building your own SaaS application.
 - [nextjs subscription payments](https://subscription-payments.vercel.app/) - Open-sourced by Vercel, uses Stripe for payments.
 - [boilerplatelist](https://boilerplatelist.com/) - Over 130 best SaaS boilerplates and starter kits, with guidance on evaluating and selecting the best SaaS boilerplate for your project needs.

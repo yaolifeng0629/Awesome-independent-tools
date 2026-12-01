@@ -122,6 +122,7 @@
 - [Shipfast](https://shipfa.st/) - (付费) 基于 Next.js，集成了登录、支付（stripe）、邮件、AI 功能
 - [SupaStarter](https://supastarter.dev) - (付费) 有 Next.js 和 Nuxt 两种模板，功能比较齐全
 - [Opensaas](https://opensaas.sh/) - React + Node.js。集成了登录、支付（stripe）、邮件、AI 功能
+- [Zelo](https://github.com/JinPen-G/Zelo) - （免费、MIT）基于 NestJS 和 React 的多租户 SaaS 底座，提供角色权限、订阅和可插拔业务 Core。
 - [SaaS-Boilerplate](https://react-saas.com/) - 一款开源的 SaaS 模板，非常适合构建自己的 SaaS 应用
 - [nextjs subscription payments](https://subscription-payments.vercel.app/) - Vercel 开源的，支付采用的是 Stripe
 - [boilerplatelist](https://boilerplatelist.com/) - 超过 130 个最佳 SaaS 样板和入门套件，并提供了评估和选择最适合项目需求的 SaaS 样板的指导

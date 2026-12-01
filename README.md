@@ -493,6 +493,8 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [myonlinetools.top](https://myonlinetools.top/) - 230+ 纯浏览器本地运行的免费开源轻应用与开发者工具箱（PDF/图片本地处理、表格、Markdown、JSON/正则/JWT、浏览器 SQLite 编辑），免登录且文件不上传服务器
+
 
 <a name="contribute"></a>
 

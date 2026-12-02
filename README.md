@@ -390,6 +390,8 @@
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - 面向编码 Agent 的本地视频结构分析和 VFML 项目导出工具，支持 CLI / MCP。
 ### 屏幕录制
 
 - [OBS Studio](https://obsproject.com/) - 开源工具，跨平台：windows、mac、linux

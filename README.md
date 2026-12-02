@@ -438,6 +438,7 @@
 ### 产品发布
 
 - [PoweredByAI](https://poweredbyai.app/) - 免费提交产品
+- [BotsTest](https://botstest.com/) - 机器人与具身智能资源目录，已公开的机器人产品、开发工具和相关资源可[免费提交 Community 收录](https://botstest.com/submit/)，另有可选付费方案。
 - [Pinterest](https://www.pinterest.com) - 发布的视频可能会被 Google 收录且免
   费
 - [Indie Hackers](https://www.indiehackers.com/) - 一个社区平台，它连接开发者们共同分享他们的公司和副业背后的策略和收入数据

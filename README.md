@@ -472,11 +472,14 @@
 
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) - (免费开源/自部署) AI Agent 编排平台，并行运行 Claude Code、Codex CLI、Gemini CLI、Aider、OpenCode，内置 Kanban 任务管理 + Git worktree 隔离 + MCP Server。支持 GitHub/GitLab/**Gitee**，BYOK 模式用户自带 API key 无平台费。
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0 开源/自部署) 多 Agent 编排器，协调 Claude Code、Codex CLI、Gemini CLI、OpenHands、Cursor、Aider 等 37 个 CLI 编程 Agent 在并行 git worktree 中工作。确定性 Python 调度器（编排零 LLM token），文件状态、MCP server、质量门、成本追踪。
+- [AudioSmith](https://actnow.dev/zh/audiosmith) - (AGPL-3.0 开源) macOS Apple Silicon 本地离线文字转语音、声音设计/克隆、有声书与视频配音工具（[GitHub](https://github.com/hehehai/AudioSmith)）
+- [VoxtMini](https://actnow.dev/zh/voxtmini) - (Apache-2.0 开源) macOS 本地语音输入、翻译与文本改写工具，在任意应用中按快捷键即可离线转写（[GitHub](https://github.com/hehehai/VoxtMini)）
 
 ### 其他工具
 
 - [黑苹果软件园](https://mackext.com/)
 - [截图工具](https://www.snipaste.com/)
+- [Pik](https://actnow.dev/zh/pik) - macOS 菜单栏屏幕取色器与调色板工具，支持对比度检测及一键复制 HEX/RGB/OKLCH/CSS 代码
 - [截图工具](https://pixpinapp.com/) - 解决了 Snipaste 长截图，gif 图问题
 - [PKeyToolWeb](https://pkeytool.com/ShareKeys) - 微软产品激活工具箱
 - [Window 激活](https://www.ahhhhfs.com/15133/) - Windows 激活工具大全 免费安全的 Windows 激活软件

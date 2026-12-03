@@ -313,6 +313,7 @@
 - [webpagetest](https://www.webpagetest.org/) - (免费) 网站速度测试
 - [gtmetrix](https://gtmetrix.com/) - (免费) 网站速度测试
 - [PageGuard](https://pageguard.org) - (免费) 网站健康扫描工具，一键检测 SEO、无障碍性（ADA/WCAG）、性能和最佳实践，AI 驱动的优化建议，支持自动监控告警
+- [SearchVitals](https://searchvitals.com/) - (免费) 网站性能与技术 SEO 诊断工具箱，支持 Core Web Vitals (INP/LCP/CLS) 实时检测、robots.txt AI 爬虫拦截验证与 llms.txt 标准生成
 - [Sentry](https://sentry.io/welcome/) - 免费额度应该是够用的，同样也有开源 版本。
 - [Locust](https://locust.io/) - 一个开源的负载测试工具。
 - [chinaz](https://tool.chinaz.com/) - 多种集合站长工具

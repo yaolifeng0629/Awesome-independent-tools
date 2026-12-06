@@ -348,6 +348,7 @@
 - [Astro Starlight](https://starlight.astro.build/) - Astro 框架的文档主题站点
 - [mintlify](https://mintlify.com/) - 轻松获取产品文档
 - [Docusaurus](https://github.com/facebook/docusaurus) - 易于维护的开源文档网站
+- [docxbatch](https://github.com/fwqfwqe/docxbatch) - 单文件命令行工具，批量处理 Word（.docx）与 Excel（.xlsx）：合并、拆分、批量替换、提取文本、导出 CSV、邮件合并
 
 ### 协议生成
 

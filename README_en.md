@@ -479,6 +479,7 @@ Thank you to our sponsors for supporting this project!
 - [Cursor Rules Usage Guide](https://cursor.directory/)
 
 <a name="contribute"></a>
+- [myonlinetools.top](https://myonlinetools.top/) - 433 free, no-login, browser-local open-source web apps & tools (PDF, image, JSON/JWT/SQLite, CSS/SVG, calculators, STEM simulations) with zero server uploads.
 
 ## How to Contribute
 

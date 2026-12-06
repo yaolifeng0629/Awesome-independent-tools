@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [Knovum](https://github.com/madebyzan/knovum) - (MIT, open-source/desktop app) Local-first AI knowledge workspace that gathers notes, web pages, documents, videos and recordings into one visual space. AI answers cite the page, paragraph or timestamp they came from and get flagged stale when the source changes, and existing knowledge can be turned into documents, illustrated articles, subtitled videos and voiceovers. Supports macOS and Windows.
 
 ### Other Tools
 

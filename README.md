@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) - 真正关闭笔记本内屏（背光断电）、电脑继续全速运行的 Windows 小工具；跑长任务不中断，按任意键唤醒且不锁屏。开源免费（MIT）。
 
 <a name="contribute"></a>
 

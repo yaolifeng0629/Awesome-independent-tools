@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [帧灵 FrameSprite](https://cn.framesprite.com/) - AI 2D 游戏精灵序列帧动画生成与浏览器端免费精灵图集切片打包工具（[Global](https://www.framesprite.com/)） 
 
 ### 屏幕录制
 

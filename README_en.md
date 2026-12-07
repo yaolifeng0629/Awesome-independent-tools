@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - (MIT, open-source single Rust binary) Zero-dependency CLI & 37-tool MCP server for coding agents with AST structural mapping, atomic symbol edits, 80-99% log compression, SQLite persistent memory, and deterministic verification gates.
 
 ### Other Tools
 

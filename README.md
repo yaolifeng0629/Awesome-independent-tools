@@ -270,6 +270,7 @@
 - [postmark templates](https://github.com/activecampaign/postmark-templates) - 电子邮件模板编辑工具
 - [临时邮箱](https://www.linshiyouxiang.net/)
 - [临时 Gmail 邮箱](https://22.do/)
+- [Tempmo 临时邮箱](https://tempmo.com/) - 免费免注册临时邮箱，支持自动提取验证码、免 Key REST API 与 Remote MCP 接口，适合独立开发测试与 AI Agent 自动化收码
 
 ### 网站分析
 

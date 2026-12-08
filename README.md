@@ -258,6 +258,7 @@
 - [PayPal](https://www.paypal.com/) - 个人账户即可使用,全球覆盖范围大
 - [Payoneer](https://www.payoneer.com/) - 个人账户可用,支持全球付款
 - [Wise](https://wise.com/) - 个人账户可用,汇率优惠,适合跨境转账
+- [IMBA Wallet](https://imbawallet.com/) - 支持 USDT 充值的虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）与 150+ 国家旅行 eSIM，同时提供独立的 AI Agent API/MCP（[agent-mcp](https://github.com/IMBAwallet/agent-mcp)）与企业 Partner B2B API，适合独立开发者出海订阅与自动化支付
 - [FastSpring](https://fastspring.com/) - 需要企业资质,提供全方位电商解决方案
 - [Ko-fi](https://ko-fi.com/) - 一个让创作者可以从粉丝那里获得打赏 💰、会员订阅 📚、商品销售 🛒 等收入的平台
 - [WildCard](https://bewildcard.com/i/DOMR3S7H) - 国内首选，86 手机号注册，一个可以开通虚拟卡服务的第三方

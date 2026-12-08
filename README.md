@@ -472,6 +472,7 @@
 
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) - (免费开源/自部署) AI Agent 编排平台，并行运行 Claude Code、Codex CLI、Gemini CLI、Aider、OpenCode，内置 Kanban 任务管理 + Git worktree 隔离 + MCP Server。支持 GitHub/GitLab/**Gitee**，BYOK 模式用户自带 API key 无平台费。
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0 开源/自部署) 多 Agent 编排器，协调 Claude Code、Codex CLI、Gemini CLI、OpenHands、Cursor、Aider 等 37 个 CLI 编程 Agent 在并行 git worktree 中工作。确定性 Python 调度器（编排零 LLM token），文件状态、MCP server、质量门、成本追踪。
+- [Plainsay](https://plainsay.app) - (MIT 开源) 原生 macOS Apple silicon 菜单栏语音输入应用（Swift/AppKit + SwiftUI），通过 WhisperKit 或 NVIDIA Parakeet TDT v3 在本地离线转录并直接粘贴到任意编辑器或终端，可选 BYOK 或云端润色（US$4/月或 US$40/年）。
 
 ### 其他工具
 

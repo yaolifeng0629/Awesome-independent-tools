@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [SnapApp](https://snapapp.im/tools) - 9 款免费免登录纯浏览器本地截图工具（API Key/PII 涂抹打码、Mac 窗口阴影渐变美化、Bug 箭头标注、Before/After 对比拼图、本地 WASM OCR 等，零上传无水印），另提供原生 macOS 14+ 截图应用（支持 Homebrew 安装）。
 
 ### 屏幕录制
 

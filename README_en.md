@@ -254,6 +254,7 @@ Thank you to our sponsors for supporting this project!
 - [PayPal](https://www.paypal.com/) - Personal accounts can be used, global coverage.
 - [Payoneer](https://www.payoneer.com/) - Personal accounts can be used, supports global payments.
 - [Wise](https://wise.com/) - Personal accounts can be used, favorable exchange rates, suitable for cross-border transfers.
+- [IMBA Wallet](https://imbawallet.com/) - USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay) and 150+ country travel eSIMs, with separate AI Agent API/MCP ([agent-mcp](https://github.com/IMBAwallet/agent-mcp)) and Partner B2B API offerings.
 - [FastSpring](https://fastspring.com/) - Requires business credentials, provides a full e-commerce solution.
 - [Ko-fi](https://ko-fi.com/) - A platform where creators can receive tips 💰, memberships 📚, and sell products 🛒 from fans.
 - [WildCard](https://bewildcard.com/i/DOMR3S7H) - The preferred choice in China, register with an 86 phone number, a third-party service for virtual card services.

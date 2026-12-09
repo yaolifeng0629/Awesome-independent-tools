@@ -456,7 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
-- [Tivrin Public MCP](https://tivrin.com/connector) - Zero-auth hiring and compensation intelligence MCP server (Streamable HTTP & OpenAPI 3.1) covering 465,000+ open roles across 34,000+ employers and 21+ markets for Claude, Cursor, VS Code, and ChatGPT.
+- [Tivrin Public MCP](https://tivrin.com/connector) - Zero-auth hiring and compensation intelligence MCP server (Streamable HTTP & OpenAPI 3.1) covering 500,000+ open roles across 34,000+ employers and 28 global markets for Claude, Cursor, VS Code, and ChatGPT.
 
 ### Other Tools
 

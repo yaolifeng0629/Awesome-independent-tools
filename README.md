@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [Facebook 广告预览工具](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) - 自定义文案，预览 Facebook 单图信息流广告，无需注册即可导出 PNG。
 
 ### 屏幕录制
 

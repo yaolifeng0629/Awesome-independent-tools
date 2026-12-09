@@ -388,6 +388,7 @@
 - [video 转 gif](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
+- [ImageTextTools](https://imagetexttools.com/) - 浏览器里直接改图片文字：上传 JPG/PNG 替换招牌、包装、海报、截图上的文字，按原图光照与字形风格重绘，每次生成 3 张候选，可免费下载 1 张高清 PNG（无需注册）
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
 
 ### 屏幕录制

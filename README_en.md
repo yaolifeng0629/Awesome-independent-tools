@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [PatentGrow](https://patentgrow.meloza.app) - (Free tier/local-first) Tauri 2 + Rust + local Ollama desktop workbench for air-gapped R&D patent invention mining, prior-art claim charts, and 7-chapter CNIPA/USPTO disclosure DOCX & Draw.io/SVG patent drawing exports.
 
 ### Other Tools
 

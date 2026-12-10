@@ -387,6 +387,7 @@
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - 免费开源 AI 图像放大器
 - [video 转 gif](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
+- [Reletter](https://aiedittextinimage.com/) - 浏览器里替换图片已有文字的在线工具，适合截图、菜单图和商品图；本地识别中英文文字，可逐块改写，复杂背景由 Pro 重绘
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
 

@@ -452,6 +452,7 @@ Thank you to our sponsors for supporting this project!
 
 - [Trello](https://trello.com/) - A flexible visual project management tool.
 - [Notion](https://www.notion.so/) - A workspace integrating notes, documents, and task management.
+- [Due Date Reminders for Google Sheets](https://addons.greatwork.company/sheets-date-reminders) - Email reminders before the dates in your Google Sheet: days before, on the day, or overdue. Runs with the sheet closed, never sends twice. Free trial, then $4.99/mo or $39/yr.
 
 ### AI Resources
 

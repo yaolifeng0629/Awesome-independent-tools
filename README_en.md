@@ -171,6 +171,7 @@ Thank you to our sponsors for supporting this project!
 ### Backend Development
 
 - [Nest.js](https://docs.nestjs.com/) - Built with Node.js.
+- [oleg-x402-tools](https://x402.fored.id) - Production x402 v2 & MCP developer utility gateway offering pay-per-call API routes and MCP tools (DNS/TLS, HTTP security headers, OpenAPI linting, supply-chain audits) settled in Base USDC.
 - [Midway.js](https://midwayjs.org/) - Built with Node.js.
 - [Django](https://www.djangoproject.com/) - Built with Python, a full-stack framework with a built-in admin panel, strong security features, and excellent internationalization support, ideal for rapid development of complex web applications.
 - [Koa](https://koajs.com/) - Built with Node.js, lightweight and highly flexible, suitable for building small applications and APIs.

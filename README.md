@@ -175,6 +175,7 @@
 ### 后端开发
 
 - [Nest.js](https://docs.nestjs.com/) - 基于 Node.js
+- [oleg-x402-tools](https://x402.fored.id) - 生产级 x402 v2 与 MCP 开发者工具网关，提供按次付费 API 路由与 MCP 工具（DNS/TLS、HTTP 安全头、OpenAPI 检查、供应链审计），基于 Base USDC 结算。
 - [Midway.js](https://midwayjs.org/) - 基于 Node.js
 - [Django](https://www.djangoproject.com/) - 基于 Python, 全栈框架，内置管理后台，安全特性完善，国际化支持强，适合快速开发复杂 web 应用
 - [Koa](https://koajs.com/) - 基于 Node.js, 轻量级，灵活性高，适合构建小型应用和 API

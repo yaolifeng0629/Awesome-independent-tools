@@ -115,6 +115,7 @@
 
 ## 工具列表
 
+- [EmbodiedCN 具身中国](https://embodiedcn.com/) - 收录 628 款人形机器人型号、250 家厂商与 826 项配置的可溯源中文目录与参数对比平台（另提供 [法语版 Entropy Robot](https://entropyrobot.com/) 与 [西语版 LookForBot](https://lookforbot.com/)）。
 ### Web 开发框架或模板
 
 - [smart-excel-ai](https://github.com/weijunext/smart-excel-ai) - (免费) 基于 Next.js, 集成了登录、支付（lemon squeezy）、AI 功能

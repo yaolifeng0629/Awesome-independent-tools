@@ -383,6 +383,7 @@
 
 - [Tinypng](https://tinypng.com/) - 图片压缩工具
 - [tiny-img](https://tiny-img.com/webp/) - PNG、JPG 格式压缩并转换为 WEBP
+- [轻点图片压缩](https://qdcto.com/pages/image_compressor.html) - 在浏览器本地按目标 KB 压缩图片，可预览结果并核对实际文件大小。
 - [在线 AI 抠图工具](https://removebg.one/)
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - 免费开源 AI 图像放大器
 - [video 转 gif](https://ezgif.com/video-to-gif)

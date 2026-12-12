@@ -285,6 +285,7 @@
 - [Microsoft Clarity](https://clarity.microsoft.com/) - 一款优秀的网站用户体验分析工具、流量分析工具
 - [AITDK SEO Extension](https://aitdk.com/zh/extension) - 一款多功能浏览器扩展，旨在提供全面的网站分析
 - [Google AdSense 替代品，并且展示了替代平台的发布商数量、广告主数量和月访问量等](https://googleadsensealternatives.com/)
+- [MandAPI GEO](https://geoseo.app/en) - 免费的单页 SEO 与 GEO（AI 搜索可见性）检测工具，逐项给出证据与修复优先级，支持导出 JSON/Markdown 报告，无需注册
 
 ### 在线客服和反馈服务
 

@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Cellwell for Google Sheets](https://addons.greatwork.company/sheets-text-tools) - Split names and text, merge columns, change case, clean spaces, extract emails and fill random data in Sheets. Every change is previewed first and undoable. Free trial, then $15/month.
 
 <a name="contribute"></a>
 

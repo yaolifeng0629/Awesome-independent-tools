@@ -437,6 +437,7 @@ Thank you to our sponsors for supporting this project!
 - [High Paying Affiliate Programs](https://highpayingaffiliateprograms.com/) - Helps marketers promote these programs, with commissions typically over 30%.
 - [Product Hunt Top 3 Strategy](https://mp.weixin.qq.com/s/Nlth1disb61qyK722x5C_A)
 - [310 Niche Websites to Promote Your Product](https://x.com/lxfater/status/1866339428773572992)
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform for indie developers and SaaS teams with pre-post subreddit rule/flair/karma pre-checks, logged-out visibility verification, 48-hour removal credit return, and 24/48/72h public snapshots.
 
 ### Logo Design
 

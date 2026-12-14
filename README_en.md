@@ -207,6 +207,7 @@ Collect the latest and most practical free tools and resources in the field of i
 - [FastSpring](https://fastspring.com/) - Requires business credentials, provides a full e-commerce solution.
 - [Ko-fi](https://ko-fi.com/) - A platform where creators can receive tips 💰, memberships 📚, and sell products 🛒 from fans.
 - [WildCard](https://bewildcard.com/i/DOMR3S7H) - The preferred choice in China, register with an 86 phone number, a third-party service for virtual card services.
+- [FeeGuard](https://feeguard.dev) (affiliated) - Checks Stripe Connect refunds and disputes for unreversed transfers, unadjusted application fees, and uncovered platform losses.
 
 ### Email Services
 

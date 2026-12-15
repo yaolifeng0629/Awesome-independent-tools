@@ -265,6 +265,7 @@ Thank you to our sponsors for supporting this project!
 - [React Mail](https://react.email/)
 - [postmark templates](https://github.com/activecampaign/postmark-templates) - An email template editing tool.
 - [Temporary Email](https://www.linshiyouxiang.net/)
+- [Temporary Mail](https://mail.4w.ink/en/) - Free anonymous disposable email, no sign-up, custom prefix and multiple domains, real-time inbox, auto cleanup, and API access.
 - [Temporary Gmail](https://22.do/)
 
 ### Website Analytics

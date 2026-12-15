@@ -269,6 +269,7 @@
 - [React Mail](https://react.email/)
 - [postmark templates](https://github.com/activecampaign/postmark-templates) - 电子邮件模板编辑工具
 - [临时邮箱](https://www.linshiyouxiang.net/)
+- [Temporary Mail](https://mail.4w.ink/) - 免费匿名临时邮箱，无需注册，支持自定义前缀与多域名后缀，实时收信、自动清理，提供 API。
 - [临时 Gmail 邮箱](https://22.do/)
 
 ### 网站分析

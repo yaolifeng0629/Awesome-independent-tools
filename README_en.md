@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Hourplot for Google Sheets](https://addons.greatwork.company/sheets-calendar-hours) - Turn Google Calendar into an hours report in Sheets: hours by client, hourly rates and totals ready to invoice. The lunch meetings stay out. Free trial of 10 reports, then $59/year or $5.99/month.
 
 <a name="contribute"></a>
 

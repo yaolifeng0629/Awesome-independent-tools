@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [MartLLM](https://martllm.com/) - (Paid, prepaid from $5) One API key that speaks both the OpenAI and Anthropic APIs, covering text, image, video and music models; failed requests cost $0. Formerly UberLLM
 
 ### Other Tools
 

@@ -285,6 +285,7 @@
 - [Microsoft Clarity](https://clarity.microsoft.com/) - 一款优秀的网站用户体验分析工具、流量分析工具
 - [AITDK SEO Extension](https://aitdk.com/zh/extension) - 一款多功能浏览器扩展，旨在提供全面的网站分析
 - [Google AdSense 替代品，并且展示了替代平台的发布商数量、广告主数量和月访问量等](https://googleadsensealternatives.com/)
+- [Vaneform](https://vaneform.com/) - 网站流量估算与域名情报分析平台，提供月访问量、流量来源、Top 国家、RDAP/WHOIS 查询及 REST / 批量流量 API（每月免费 100 额度）
 
 ### 在线客服和反馈服务
 

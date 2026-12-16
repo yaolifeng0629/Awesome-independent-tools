@@ -370,6 +370,7 @@ Thank you to our sponsors for supporting this project!
 - [vectorCraftr](https://vectorcraftr.com/?utm_source=gapis.money) - A large collection of free illustration resources.
 - [pexels](https://www.pexels.com/zh-cn/) - Free high-definition image resources.
 - [vectorizer](https://vectorizer.com/zh/) - Image vectorization.
+- [TERRA](https://meloza.app) - Interactive MapLibre GL JS v5 3D GIS terrain globe showcasing 112 natural scenic wonders across 23 countries with 624 vertical 9:19.5 4K mobile wallpapers and live lock-screen preview
 
 ### Media Processing Tools
 

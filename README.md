@@ -378,6 +378,7 @@
 - [vectorCraftr](https://vectorcraftr.com/?utm_source=gapis.money) - 大量免费的插图素材
 - [pexels](https://www.pexels.com/zh-cn/) - 免费素材高清图片
 - [vectorizer](https://vectorizer.com/zh/) - 图片矢量化
+- [TERRA · 境壁](https://meloza.app) - 基于 MapLibre GL v5 真实 3D 地形地球的 4K 自然奇观手机壁纸库，覆盖 23 国 112 景点 624 张 9:19.5 竖屏壁纸并支持实时锁屏预览
 
 ### 图片视频处理工具
 

@@ -379,6 +379,7 @@ Thank you to our sponsors for supporting this project!
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
+- [PaneTool](https://panetool.com/) - 280 free browser-based tools for image compression, conversion, video, PDF, and developer utilities; runs locally with no uploads.
 
 ### Screen Recording
 

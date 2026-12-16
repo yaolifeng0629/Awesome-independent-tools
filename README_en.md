@@ -167,6 +167,7 @@ Thank you to our sponsors for supporting this project!
 - [How to do SEO optimization?](https://magickseo.com/)
 - [AITDK SEO Extension](https://aitdk.com/extension) - A free All-in-One SEO plugin.
 - [Web-based video and audio player](https://player.style/)
+- [HtmlDrag](https://htmldrag.com/) - Browser-based visual editor for existing and AI-generated HTML pages, plus 100+ free no-signup web and email utilities.
 
 ### Backend Development
 

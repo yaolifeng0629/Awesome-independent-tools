@@ -271,6 +271,8 @@
 - [临时邮箱](https://www.linshiyouxiang.net/)
 - [临时 Gmail 邮箱](https://22.do/)
 
+- [FairValid](https://fairvalid.com/) - 托管式邮箱验证服务，支持网页、REST API 和 MCP；需注册，每月有限免费额度，额外用量付费。
+
 ### 网站分析
 
 - [Clarity](https://clarity.microsoft.com/) - 微软出品的分析工具

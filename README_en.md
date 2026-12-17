@@ -391,6 +391,7 @@ Thank you to our sponsors for supporting this project!
 
 - [links](https://link.bnyer.cn/) - URL shortener.
 - [soo](https://soo.run/) - URL shortener tool.
+- [ShortURL Wiki](https://shorturl.wiki/en/) - Free web URL shortening and downloadable QR codes; optional API plans are paid.
 - [Long URL Generator](https://biubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiu.com/index-real.html)
 
 ### Information Channels

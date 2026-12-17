@@ -401,6 +401,7 @@
 
 - [links](https://link.bnyer.cn/) - 短链接生成器
 - [soo](https://soo.run/) - 短网址，短链接工具
+- [ShortURL Wiki](https://shorturl.wiki/en/) - 免费网页短链生成与二维码下载；付费 API 另行提供。
 - [长链接生成器](https://biubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiubiu.com/index-real.html)
 
 ### 信息渠道

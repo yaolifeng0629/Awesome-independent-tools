@@ -267,6 +267,8 @@ Thank you to our sponsors for supporting this project!
 - [Temporary Email](https://www.linshiyouxiang.net/)
 - [Temporary Gmail](https://22.do/)
 
+- [FairValid](https://fairvalid.com/) - Hosted email verification through the web, REST API and MCP; account required, with a limited recurring free allowance and paid additional usage.
+
 ### Website Analytics
 
 - [Clarity](https://clarity.microsoft.com/) - An analytics tool by Microsoft.

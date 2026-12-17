@@ -445,7 +445,7 @@
 - [流光卡片](https://fireflycard.shushiai.com/en) - 一款文字排版海报生成推广工具
 - [在线英文签名](https://codepen.io/kiranpate1/full/ExBpaeW)
 - [AdsDog](https://adsdog.ai/) - 通过一个 URL 就可以由 AI 生成高质量的数字人广告宣传视频
-- - [TGPer Ads Calculator](https://tgads.icu/tools/telegram-ads-calculator) - 免费在线 Telegram Ads 预算计算器，可估算 CPM 预算与点击量；独立第三方工具，非 Telegram 官方
+- [TGPer Ads Calculator](https://tgads.icu/tools/telegram-ads-calculator) - 免费在线 Telegram Ads 预算计算器，可估算 CPM 预算与点击量；独立第三方工具，非 Telegram 官方
 - [High Paying Affiliate Programs](https://highpayingaffiliateprograms.com/) - 帮助市场人员在推广这些项目, 佣金基本上都是 30% 以上
 - [Product Hunt 冲榜前三攻略](https://mp.weixin.qq.com/s/Nlth1disb61qyK722x5C_A)
 - [310 个网站小众点的网站宣传自己的产品](https://x.com/lxfater/status/1866339428773572992)
@@ -546,4 +546,3 @@
 ## 贡献者
 
 <a href="https://github.com/yaolifeng0629/Awesome-independent-tools/graphs/contributors"><img src="https://contrib.nn.ci/api?repo=yaolifeng0629/Awesome-independent-tools" /></a>
--

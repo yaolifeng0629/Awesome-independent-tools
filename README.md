@@ -209,6 +209,7 @@
 - [midday.ai](https://midday.ai/) - 企业财务自动化，关联了各大银行账单，将重复的会计工作程序化、生成财务报告、发票开具。
 - [hyperui.dev](https://www.hyperui.dev/) - 免费的 Tailwind CSS 组件的集合
 - [magicui](https://magicui.design/) - 专业动画组件
+- [Gelatin UI](https://gelatinui.com/) - 可在线预览的 React 组件和页面区块，支持通过 shadcn CLI 按需添加源码，包含免费和付费内容。
 - [TailwindCSS Buttons](https://devdojo.com/tailwindcss/buttons) - TailwindCSS 按钮的独特集合
 - [tailwindtoolbox](https://www.tailwindtoolbox.com/) - 提供了一系列免费的 Tailwind CSS 模板、组件和资源
 - [nextjstemplates](https://nextjstemplates.com/) - Next.js Templates 提供多样化专业模板

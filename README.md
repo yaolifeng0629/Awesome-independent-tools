@@ -434,6 +434,7 @@
 - [一个获取 stripe 高权重外链（DR93）的方法](https://m.okjike.com/originalPosts/66df00babe1b0f6ab7a4f8d7)
 - [关键词分析网站](https://ahrefs.com/zh/keywords-explorer)
 - [我跑通了全球收付款的流程](https://mp.weixin.qq.com/s/y_XRFa8pzkgV-GqttSotqw)
+- [IndiePerks](https://indieperks.dev/zh/) - 独立开发者可用的创业额度、长期免费额度和 SaaS 优惠清单，每条标注能否自助申请、是否绑卡、超额后如何处理，每天自动核验官方页面
 
 ### 产品发布
 

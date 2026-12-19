@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [n8n AI Growth Workflows (Lite)](https://github.com/Owen7563stu/n8n-ai-growth-workflows-lite) - (MIT, open-source/self-hosted) Zero-key n8n 1.x starter workflows for indie founders and growth engineers: Hacker News buying-intent radar, public pricing change watcher, and B2B domain ICP qualifier, with optional Claude/Cursor MCP config.
 
 ### Other Tools
 

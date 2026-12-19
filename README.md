@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [KoraKit Lab Calculators](https://lewis4800.github.io/feedgrid-mvp/kits.html#free-tools) - 独立的免费浏览器计算器 10 种：Etsy 费用、1099 季度税、Airbnb 房东收益、SaaS 现金跑道、TikTok Shop 利润率等，无需注册。
 
 <a name="contribute"></a>
 

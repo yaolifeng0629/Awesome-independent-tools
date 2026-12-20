@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - (MIT, open-source/self-hosted) AI API relay and resale system. One OpenAI / Anthropic-compatible endpoint in front of your own upstream keys, your own sell price, and a separate key, balance and bill for every customer, with top-up packs built in. Go + React, one-command Docker install, offline install supported.
 
 ### Other Tools
 

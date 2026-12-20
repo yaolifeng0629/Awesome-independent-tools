@@ -36,7 +36,7 @@ Thank you to our sponsors for supporting this project!
 </td>
 </tr>
 
-<tr>
+<!-- <tr>
 <td width="200" align="center" valign="middle">
 <a href="https://go.nli.one/immerse">
 <img src="assets/img/whop-sponsor.png" alt="Whop" width="190" />
@@ -49,9 +49,9 @@ Thank you to our sponsors for supporting this project!
 <p><strong>Partner benefits:</strong> After signing up through our partner link, you get exclusive resources by private message, plus reduced fees within <strong>24 to 48 hours</strong>. You also get personal support to grow your business through Whop's partnership with Awesome-independent-tools.</p>
 <p><a href="https://go.nli.one/immerse">Start on Whop →</a></p>
 </td>
-</tr>
+</tr> -->
 <!-- Sidrune 与其他赞助商保持相同图片尺寸和双列布局；中英文文案与专属推广链接须同步维护。 -->
-<tr>
+<!-- <tr>
 <td width="200" align="center" valign="middle">
 <a href="https://cn.sidrune.ai/register?aff=PGNDL87SG3BL&promo=YLF_GITHUB">
 <img src="assets/img/sidrune-sponsor.png" alt="Sidrune AI" width="190" />
@@ -63,7 +63,7 @@ Thank you to our sponsors for supporting this project!
 <p>Sidrune AI operates its own Claude account pool. Verify models at <a href="https://cn.sidrune.ai/register?aff=PGNDL87SG3BL&promo=YLF_GITHUB">http://cctest.ai/</a>. With 100+ routes and groups covering leading models from overseas providers, model access starts at 1.5% of the regular price. Invoices and corporate bank transfers are supported.</p>
 <p><a href="https://cn.sidrune.ai/register?aff=PGNDL87SG3BL&promo=YLF_GITHUB">Get started with Sidrune AI →</a></p>
 </td>
-</tr>
+</tr> -->
 
 </table>
 

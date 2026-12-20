@@ -37,7 +37,7 @@
 </td>
 </tr>
 
-<tr>
+<!-- <tr>
 <td width="200" align="center" valign="middle">
 <a href="https://go.nli.one/immerse">
 <img src="assets/img/whop-sponsor.png" alt="Whop" width="190" />
@@ -50,10 +50,10 @@
 <p><strong>合作专属福利：</strong>通过合作链接注册后，可通过私信获取专属资源，并在 <strong>24–48 小时内享受费率优惠</strong>。借助 Whop 与 Awesome-independent-tools 的合作，还可获得业务增长方面的个性化支持。</p>
 <p><a href="https://go.nli.one/immerse">开始使用 Whop →</a></p>
 </td>
-</tr>
+</tr> -->
 
 <!-- Sidrune 与其他赞助商保持相同图片尺寸和双列布局；中英文文案与专属推广链接须同步维护。 -->
-<tr>
+<!-- <tr>
 <td width="200" align="center" valign="middle">
 <a href="https://cn.sidrune.ai/register?aff=PGNDL87SG3BL&promo=YLF_GITHUB">
 <img src="assets/img/sidrune-sponsor.png" alt="Sidrune AI" width="190" />
@@ -65,7 +65,7 @@
 <p>Sidrune AI自营Claude源头号池，模型验真: <a href="https://cn.sidrune.ai/register?aff=PGNDL87SG3BL&promo=YLF_GITHUB">http://cctest.ai/</a>。100+线路与分组，覆盖主流海外模型，模型接入低至0.15折，支持开票及对公转账。</p>
 <p><a href="https://cn.sidrune.ai/register?aff=PGNDL87SG3BL&promo=YLF_GITHUB">开始使用 Sidrune AI →</a></p>
 </td>
-</tr>
+</tr> -->
 
 </table>
 

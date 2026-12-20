@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [KoraKit Lab Calculators](https://lewis4800.github.io/feedgrid-mvp/kits.html#free-tools) - Ten free browser calculators for indie founders and small businesses: Etsy fees, 1099 quarterly tax, Airbnb co-host payout, SaaS runway, TikTok Shop margin and more. No signup.
 
 <a name="contribute"></a>
 

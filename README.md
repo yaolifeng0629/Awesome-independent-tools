@@ -382,6 +382,7 @@
 ### 图片视频处理工具
 
 - [Tinypng](https://tinypng.com/) - 图片压缩工具
+- [DrawMini](https://drawmini.com) - 免费的 Paint 风格浏览器绘图工具，无需账号，本地保存
 - [tiny-img](https://tiny-img.com/webp/) - PNG、JPG 格式压缩并转换为 WEBP
 - [在线 AI 抠图工具](https://removebg.one/)
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - 免费开源 AI 图像放大器

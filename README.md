@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [Mint 3D 素材库与 AI 3D 生成器](https://mint.gg/free-3d-models) - 提供 8,500+ 免费 CC0 1.0 可商用 GLB 3D 模型、文本/图片生成 3D 模型与托管远程 3D MCP 服务
 
 <a name="contribute"></a>
 

@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Needle](https://github.com/Yvsleyen00941/Needle) - Free now playing widget for Mac that sits beside the Dock: cover, title and artist from Spotify, Apple Music or a browser.
 
 <a name="contribute"></a>
 

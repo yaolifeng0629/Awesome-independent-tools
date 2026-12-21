@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [Needle](https://github.com/Yvsleyen00941/Needle) - Mac 桌面 Dock 旁的正在播放小组件，显示封面、歌名和歌手，支持 Spotify、Apple Music 和浏览器
 
 <a name="contribute"></a>
 

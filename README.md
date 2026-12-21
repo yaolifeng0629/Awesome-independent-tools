@@ -476,6 +476,7 @@
 ### 其他工具
 
 - [黑苹果软件园](https://mackext.com/)
+- [BatteryHub](https://github.com/BigTiger12688/BatteryHub) - 在 Windows 托盘分别查看蓝牙和 2.4 GHz 外设电量，录音前可检查双麦克风套装中哪支需要充电。
 - [截图工具](https://www.snipaste.com/)
 - [截图工具](https://pixpinapp.com/) - 解决了 Snipaste 长截图，gif 图问题
 - [PKeyToolWeb](https://pkeytool.com/ShareKeys) - 微软产品激活工具箱

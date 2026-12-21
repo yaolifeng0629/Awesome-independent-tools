@@ -342,6 +342,7 @@
 - [腾讯云](https://cloud.tencent.com/act/pro/domain-sale) - 国内平台，cn 域名首选平台
 
 ### 文档管理
+- [Image to Excel](https://imagetoexcel.io/) - 基于 AI 视觉版面感知的在线图片/扫描件 PDF 转 Excel (.xlsx) 与 CSV 表格工具，支持无边框表格与合并表头精准提取。
 
 - [VitePress](https://vitepress.vuejs.org) - 基于 Vite & Vue 驱动的静态站点生成器
 - [Notion](https://notion.so)

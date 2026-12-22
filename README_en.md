@@ -413,6 +413,7 @@ Thank you to our sponsors for supporting this project!
 - [Cursor in Action](https://www.youtube.com/@realmckaywrigley/videos) - A YouTube channel guiding you through projects from scratch using Cursor.
 - [The Entire R&D Journey of "Independent Developer King" Pieter Levels](https://www.youtube.com/watch?v=oFtjKbXKqbg)
 - [72 Top Global AI Sources](https://tidyread.ai/recommended-recipes/ai-reading-list-pro-cn) - Subscribe to 72 top global AI sources with one click, and receive daily translated and summarized briefings.
+- [FinHot](https://finhot.wangdada8208.xyz/en) - (Free) Bilingual (EN/ZH) financial news intelligence platform covering China and global primary sources with hot rankings, evolving event timelines, daily/weekly/monthly briefings, RSS, an open REST API, and an anonymous remote MCP server (7 read-only tools).
 - [chuhaiqu](https://blogs.chuhaiqu.club/account-open-stats/) - A summary table of company registration and bank account opening for global expansion.
 - [Gumroad](https://gumroad.com/) - A platform for mining inspiration, understanding market trends, and customer needs, becoming an important reference for creation and product development.
 - [Free Keyword Tool Website](https://www.anotherkeywordtool.com/)

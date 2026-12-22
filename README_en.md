@@ -379,6 +379,7 @@ Thank you to our sponsors for supporting this project!
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
+- [BlenderAPI Normal Map Generator](https://blenderapi.com/render-glossary/shaders/normal-map-generator) - Turn a height map or photo into normal, AO, curvature, and roughness maps in the browser, with OpenGL/DirectX export. Images are not uploaded.
 
 ### Screen Recording
 

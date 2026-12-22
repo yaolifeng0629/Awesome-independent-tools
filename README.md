@@ -118,6 +118,7 @@
 ### Web 开发框架或模板
 
 - [smart-excel-ai](https://github.com/weijunext/smart-excel-ai) - (免费) 基于 Next.js, 集成了登录、支付（lemon squeezy）、AI 功能
+- [PostEverywhere](https://posteverywhere.ai/) - (免费增值) AI 社交媒体定时发布与跨平台管理工具，支持 LinkedIn、X、Instagram、TikTok、YouTube 和 Threads
 - [Opensaas](https://github.com/wasp-lang/open-saas/) - (免费) 基于 React + Node.js，集成了登录、支付（stripe）、邮件、AI 功能
 - [Shipfast](https://shipfa.st/) - (付费) 基于 Next.js，集成了登录、支付（stripe）、邮件、AI 功能
 - [SupaStarter](https://supastarter.dev) - (付费) 有 Next.js 和 Nuxt 两种模板，功能比较齐全

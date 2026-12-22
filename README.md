@@ -224,6 +224,7 @@
 - [animata](https://animata.design/) - 收藏了各种交互动画和效果
 - [spark-ui](https://spark-ui.dev/) - 构建动画组件 UI
 - [magicui](https://magicui.design/) - 50 多个免费开源动画组件，使用 React、Typescript、Tailwind CSS 和 Framer Motion 构建
+- [Shadcnblocks](https://www.shadcnblocks.com/) - 基于 React 和 Tailwind CSS 的 shadcn/ui 区块、组件和模板，提供免费和付费内容
 - [通过图形化编辑器轻松创建和自定义各种网页组件](https://tailwind-generator.com/)
 - [一个专门处理数字动画的 React 组件](https://github.com/barvian/number-flow)
 

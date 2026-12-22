@@ -423,6 +423,7 @@
 - [Cursor 实战](https://www.youtube.com/@realmckaywrigley/videos) - 一个带着你用 Cursor 从零开始做项目的 Youtube 频道
 - [独立开发者之王”Pieter Levels 的整个研发历程](https://www.youtube.com/watch?v=oFtjKbXKqbg)
 - [72 个全球顶级 AI 信源](https://tidyread.ai/recommended-recipes/ai-reading-list-pro-cn) - 一键订阅 72 个全球顶级 AI 信源，每日自动生成翻译、摘要后的简报推送给你
+- [FinHot（金融热榜）](https://finhot.wangdada8208.xyz/zh) - (免费) 中英双语金融财经新闻情报平台，覆盖中国与全球财经一手信源，提供热榜、演化事件时间线、日报/周报/月报、RSS、开放 REST API 及免注册远程 MCP 服务（7 个只读工具）
 - [chuhaiqu](https://blogs.chuhaiqu.club/account-open-stats/) - 出海注册公司、银行开户情况汇总表
 - [Gumroad](https://gumroad.com/) - 用于挖掘灵感，了解市场趋势和顾客需求，成为创作和产品开发的重要参考
 - [免费关键字工具网站](https://www.anotherkeywordtool.com/)

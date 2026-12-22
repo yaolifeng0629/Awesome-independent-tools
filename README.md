@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - 纯浏览器本地 Web Audio / WebCodecs 音频可视化与视频导出工具，支持 15 种模式（频谱/歌词视频/Spotify Canvas/声波 SVG）及本地 MP4/WebM/PNG 导出，零上传免注册
 
 ### 屏幕录制
 

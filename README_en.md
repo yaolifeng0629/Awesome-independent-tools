@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Shelfferry for Framer](https://addons.greatwork.company/framer-shopify) - Shelfferry syncs Shopify products, variants and collections into linked Framer CMS collections, and adds a buy button, cart, price and options components that all check out on Shopify.
 
 <a name="contribute"></a>
 

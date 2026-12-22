@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [XXF MP4 转 HLS](https://xxf.app/tools/video-to-m3u8/) - 在浏览器本地将短视频转为 M3U8 播放列表和 TS 分片，打包下载用于网页播放测试
 
 ### 屏幕录制
 

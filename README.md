@@ -259,6 +259,7 @@
 - [Payoneer](https://www.payoneer.com/) - 个人账户可用,支持全球付款
 - [Wise](https://wise.com/) - 个人账户可用,汇率优惠,适合跨境转账
 - [FastSpring](https://fastspring.com/) - 需要企业资质,提供全方位电商解决方案
+- [Plandalf](https://plandalf.com/) - 在自己的网站上加结账页，支持加购、追加销售和限时优惠倒计时，款项直接进入自己的 Stripe 账户。前 2,000 美元销售额免费
 - [Ko-fi](https://ko-fi.com/) - 一个让创作者可以从粉丝那里获得打赏 💰、会员订阅 📚、商品销售 🛒 等收入的平台
 - [WildCard](https://bewildcard.com/i/DOMR3S7H) - 国内首选，86 手机号注册，一个可以开通虚拟卡服务的第三方
 

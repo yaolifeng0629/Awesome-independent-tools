@@ -472,6 +472,7 @@
 
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) - (免费开源/自部署) AI Agent 编排平台，并行运行 Claude Code、Codex CLI、Gemini CLI、Aider、OpenCode，内置 Kanban 任务管理 + Git worktree 隔离 + MCP Server。支持 GitHub/GitLab/**Gitee**，BYOK 模式用户自带 API key 无平台费。
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0 开源/自部署) 多 Agent 编排器，协调 Claude Code、Codex CLI、Gemini CLI、OpenHands、Cursor、Aider 等 37 个 CLI 编程 Agent 在并行 git worktree 中工作。确定性 Python 调度器（编排零 LLM token），文件状态、MCP server、质量门、成本追踪。
+- [Health Vietnam](https://healthvietnam.com) - (免费/Zero-PHI/CC-BY-4.0) 多语言临床健康计算器与零鉴权 Remote MCP 平台（[GitHub](https://github.com/healthvietnam/healthvietnam.com)），内置 60 个浏览器本地隐私临床计算器（60/60 via MCP，覆盖 WHO 亚太 BMI/TDEE、CKD-EPI 2021 eGFR、Sampson-NIH 2020 血脂、FIB-4、PREVENT 2024）、52 套健康测评、5 个 `SKILL.md` 技能、公开方法学中心、134,700+ 越南医疗与医保机构目录及 15 语言目录（仅作教育参考，Zero-PHI）。
 
 ### 其他工具
 

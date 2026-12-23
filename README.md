@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [号通查](https://524900.xyz/) - 号码二要素验证与法人号码核验工具，核对姓名与手机号、法人与联系号码是否一致（中文站）
 
 <a name="contribute"></a>
 

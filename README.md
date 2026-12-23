@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [借风析品](https://www.jiefengxp.com/) - 覆盖 14 大亚马逊站点的选品、关键词挖掘与广告分析平台，提供免费随行插件与 Amazon MCP 数据服务
 
 <a name="contribute"></a>
 

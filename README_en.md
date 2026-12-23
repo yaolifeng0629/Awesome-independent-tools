@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [Health Vietnam](https://healthvietnam.com) - (Free, Zero-PHI, CC-BY-4.0) Browser-private clinical calculators and zero-auth Remote MCP hub ([GitHub](https://github.com/healthvietnam/healthvietnam.com)) featuring 60 calculators (60/60 via MCP: WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, Sampson-NIH 2020 lipids, FIB-4, PREVENT 2024), 52 quizzes across 28 specialties, 5 `SKILL.md` skills, localized Methodology Centers, 134,700+ Vietnam medical & BHYT facilities, and a 15-language directory (educational reference only).
 
 ### Other Tools
 

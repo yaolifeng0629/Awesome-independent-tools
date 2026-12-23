@@ -227,6 +227,8 @@
 - [通过图形化编辑器轻松创建和自定义各种网页组件](https://tailwind-generator.com/)
 - [一个专门处理数字动画的 React 组件](https://github.com/barvian/number-flow)
 
+- [heroui-editor](https://heroui-editor.tszones.com) - 用 HeroUI v3 组件做的开源 React 富文本编辑器（MIT），基于 Lexical，支持表格、评论、修改建议和 Markdown 导入导出。
+
 ### 原型设计
 
 - [墨刀](https://modao.cc/) - 国内产品原型设计工具

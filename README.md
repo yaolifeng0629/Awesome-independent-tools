@@ -472,6 +472,7 @@
 
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) - (免费开源/自部署) AI Agent 编排平台，并行运行 Claude Code、Codex CLI、Gemini CLI、Aider、OpenCode，内置 Kanban 任务管理 + Git worktree 隔离 + MCP Server。支持 GitHub/GitLab/**Gitee**，BYOK 模式用户自带 API key 无平台费。
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0 开源/自部署) 多 Agent 编排器，协调 Claude Code、Codex CLI、Gemini CLI、OpenHands、Cursor、Aider 等 37 个 CLI 编程 Agent 在并行 git worktree 中工作。确定性 Python 调度器（编排零 LLM token），文件状态、MCP server、质量门、成本追踪。
+- [LynxFlow](https://www.lynxflow.co/) - 独立开发者维护的 410 款中英双语 AI 工具导航与模型价格库（20 个分类、每日巡检、开放 JSON API），配套双语技术博客 [blog.lynxflow.co](https://blog.lynxflow.co/)。
 
 ### 其他工具
 
@@ -493,7 +494,6 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
-- [LynxFlow](https://www.lynxflow.co/) - 独立开发者维护的 410 款中英双语 AI 工具导航与模型价格库（20 个分类、每日巡检、开放 JSON API），配套双语技术博客 [blog.lynxflow.co](https://blog.lynxflow.co/)。
 
 <a name="contribute"></a>
 

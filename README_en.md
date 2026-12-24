@@ -255,7 +255,7 @@ Thank you to our sponsors for supporting this project!
 - [Payoneer](https://www.payoneer.com/) - Personal accounts can be used, supports global payments.
 - [Wise](https://wise.com/) - Personal accounts can be used, favorable exchange rates, suitable for cross-border transfers.
 - [FastSpring](https://fastspring.com/) - Requires business credentials, provides a full e-commerce solution.
-- [Plandalf](https://plandalf.com/) - Adds a checkout to your own website, with order bumps, upsells and deadline timers. Sales go to your own Stripe account. Free for your first $2k in sales.
+- [Plandalf](https://plandalf.com/) - Adds a checkout to your own website, with order bumps, upsells and deadline timers. Sales go to your own Stripe account. Free for your first $2k in sales, then from $25/month.
 - [Ko-fi](https://ko-fi.com/) - A platform where creators can receive tips 💰, memberships 📚, and sell products 🛒 from fans.
 - [WildCard](https://bewildcard.com/i/DOMR3S7H) - The preferred choice in China, register with an 86 phone number, a third-party service for virtual card services.
 

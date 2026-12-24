@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [LynxFlow](https://www.lynxflow.co/) - Curated bilingual directory of 410 AI tools and model pricing across 20 categories, with daily link checks, open JSON API, and companion bilingual engineering blog [blog.lynxflow.co/en/](https://blog.lynxflow.co/en/).
 
 ### Other Tools
 

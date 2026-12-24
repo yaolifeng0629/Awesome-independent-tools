@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [THE EYE Free Tools](https://app.anagumai.com/free-tools) - 11 free, no-signup browser tools for PDF merge/split/text extraction, DOCX and image to PDF, Crossref/OpenAlex DOI citation verification, BibTeX/RIS conversion, academic word count, and audio-to-WAV, running client-side without file uploads. Paired with an MIT GitHub Action and THE EYE research workspace.
 
 ### Other Tools
 

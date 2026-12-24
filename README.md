@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [LynxFlow](https://www.lynxflow.co/) - 独立开发者维护的 410 款中英双语 AI 工具导航与模型价格库（20 个分类、每日巡检、开放 JSON API），配套双语技术博客 [blog.lynxflow.co](https://blog.lynxflow.co/)。
 
 <a name="contribute"></a>
 

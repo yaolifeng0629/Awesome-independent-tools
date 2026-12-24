@@ -434,6 +434,7 @@
 - [一个获取 stripe 高权重外链（DR93）的方法](https://m.okjike.com/originalPosts/66df00babe1b0f6ab7a4f8d7)
 - [关键词分析网站](https://ahrefs.com/zh/keywords-explorer)
 - [我跑通了全球收付款的流程](https://mp.weixin.qq.com/s/y_XRFa8pzkgV-GqttSotqw)
+- [DianSou 电搜](https://diansou.org/) - 免费、无需登录的 Telegram 搜索引擎，可搜索 335 万+ 公开频道、群组和历史帖子，适合独立开发者调研 Telegram 社区、寻找推广渠道并排查假粉与诈骗频道
 
 ### 产品发布
 

@@ -464,6 +464,7 @@ Thank you to our sponsors for supporting this project!
 - [Screenshot Tool](https://pixpinapp.com/) - Solves Snipaste's long screenshot and GIF issues.
 - [PKeyToolWeb](https://pkeytool.com/ShareKeys) - A Microsoft product activation toolbox.
 - [Windows Activation](https://www.ahhhhfs.com/15133/) - A collection of free and safe Windows activation tools.
+- [Gold VM Manager](https://goldvmmanager.com/) - (Free) Open-source app that runs Claude Code in isolated VMs with dedicated proxy exits; drag-and-drop file delivery into guests.
 - [neatdownloadmanager](https://www.neatdownloadmanager.com/index.php/en/) - An alternative to IDM.
 - [KMS](https://kms.cx/#) - One-click activation for Windows/Office.
 - [cobalt](https://cobalt.tools/) - A resource download tool for all types of resources, just need a URL.

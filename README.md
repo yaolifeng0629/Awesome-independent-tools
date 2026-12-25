@@ -480,6 +480,7 @@
 - [截图工具](https://pixpinapp.com/) - 解决了 Snipaste 长截图，gif 图问题
 - [PKeyToolWeb](https://pkeytool.com/ShareKeys) - 微软产品激活工具箱
 - [Window 激活](https://www.ahhhhfs.com/15133/) - Windows 激活工具大全 免费安全的 Windows 激活软件
+- [Gold VM Manager](https://goldvmmanager.com/) - 免费开源，把 Claude Code 关进独立虚拟机跑，专属代理出口防封号，拖拽传文件
 - [neatdownloadmanager](https://www.neatdownloadmanager.com/index.php/en/) - IDM 的替代软件
 - [KMS](https://kms.cx/#) - KMS 一键激活 windows/office
 - [cobalt](https://cobalt.tools/) - 各类资源下载神器，只需一个 URL

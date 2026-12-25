@@ -406,6 +406,7 @@ Thank you to our sponsors for supporting this project!
 - [Global Cooking Book](https://minibook.notion.site/b39d0ac975a44f3089639215d96135a0)
 - [Chief AI Office](https://www.chiefaioffice.xyz/) - A platform focused on tracking AI startup funding trends. Provides daily AI funding intelligence to over 5,000 readers from top institutions like OpenAI, a16z, and Google, helping you stay ahead of industry trends and seize investment opportunities.
 - [Toolify.ai](https://www.toolify.ai/) - Easily discover and understand the hottest AI applications and services, helping you stay on top of AI trends and uncover potential business opportunities.
+- [TiorAI](https://tiorai.com/) - An English-language directory of AI tools with comparisons, a prompt library and a glossary
 - [List of Chinese Independent Developer Projects](https://github.com/1c7/chinese-independent-developer) - A list of Chinese independent developer projects.
 - [List of Chinese Independent Developer Projects - Programmer Edition](https://github.com/1c7/chinese-independent-developer/blob/master/README-Programmer-Edition.md) - A list of Chinese independent developer projects.
 - [Semrush](https://www.semrush.com/) - A powerful keyword research tool.

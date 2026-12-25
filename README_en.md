@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Tidywell for Google Docs](https://addons.greatwork.company/docs-text-tools) - Sort lines, lists and tables, change case and clean up pasted text in Google Docs. Preview every change before it happens and Undo any time. 15-use trial, then $4.99/month, $44/year or $100 once.
 
 <a name="contribute"></a>
 

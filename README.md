@@ -416,6 +416,7 @@
 - [出海小炒本](https://minibook.notion.site/b39d0ac975a44f3089639215d96135a0)
 - [Chief AI Office](https://www.chiefaioffice.xyz/) - 一个专注于跟踪 AI 初创公司融资动态的情报平台。每天为 5000+ 来自 OpenAI、a16z、Google 等顶级机构的读者提供最新 AI 融资情报，助你洞悉行业趋势,把握投资机遇
 - [Toolify.ai](https://www.toolify.ai/) - 轻松发现和了解当下最火热的 AI 应用和服务，帮助你把握 AI 发展趋势，发现潜在的商机
+- [TiorAI](https://tiorai.com/) - 英文 AI 工具目录，提供工具对比、提示词库和术语表
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer) - 中国独立开发者项目列表
 - [中国独立开发者项目列表-程序员版](https://github.com/1c7/chinese-independent-developer/blob/master/README-Programmer-Edition.md) - 中国独立开发者项目列表
 - [Semrush](https://www.semrush.com/) - 一款功能强大的关键词研究工具

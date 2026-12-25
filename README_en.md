@@ -457,6 +457,8 @@ Thank you to our sponsors for supporting this project!
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
 
+- [9RouterX](https://9routerx.yanstd.dev) - (MIT, open-source/self-hosted) Single-binary Go LLM gateway and token saver with an embedded web dashboard, OpenAI- and Anthropic-compatible endpoints, automatic failover, and 416 provider entries including 248 free models.
+
 ### Other Tools
 
 - [Black Apple Software Park](https://mackext.com/)

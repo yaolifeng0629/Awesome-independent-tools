@@ -472,6 +472,7 @@
 
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) - (免费开源/自部署) AI Agent 编排平台，并行运行 Claude Code、Codex CLI、Gemini CLI、Aider、OpenCode，内置 Kanban 任务管理 + Git worktree 隔离 + MCP Server。支持 GitHub/GitLab/**Gitee**，BYOK 模式用户自带 API key 无平台费。
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0 开源/自部署) 多 Agent 编排器，协调 Claude Code、Codex CLI、Gemini CLI、OpenHands、Cursor、Aider 等 37 个 CLI 编程 Agent 在并行 git worktree 中工作。确定性 Python 调度器（编排零 LLM token），文件状态、MCP server、质量门、成本追踪。
+- [EveryInfra Browser Extension & Free Dev Tools](https://github.com/everyinfra/everyinfra-browser-extension) - (MIT 开源/免登录工具) Chrome/Edge/Firefox 零遥测网页数据提取扩展，自动识别 16 个常见站点一键导出 JSON/UTF-8 CSV/Google Sheets TSV 与 Remote MCP 配置，附带 [51 款免登录在线开发小工具](https://everyinfra.github.io/everyinfra-browser-extension/zh/)，底层接通 176 个平台、1,820 项能力与 17 项 AI 搜索，按量 USD 计费、无月租、同步调用失败不收费。
 
 ### 其他工具
 

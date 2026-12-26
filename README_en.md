@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Buzzwell for Google Forms](https://addons.greatwork.company/forms-live-quiz) - Present a Google Form as a live quiz game: one question at a time on the big screen, answers on phones, live bar chart and leaderboard, results saved to your form. Free trial, then $9.99/month.
 
 <a name="contribute"></a>
 

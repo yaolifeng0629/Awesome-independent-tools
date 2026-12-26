@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [AIGC Ultra Prompt](https://prompt.aigcultra.com/ai-video-prompt-generator) - Free browser tool that turns a scene, camera move and duration into a video prompt and timed shot plan. No signup required.
 
 ### Other Tools
 

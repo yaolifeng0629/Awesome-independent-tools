@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [萤炬工具箱](https://tools.wflynn.cn/) - 免费免登录的中文在线工具箱，图片压缩、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具共 287 个入口，多数在浏览器本地计算
 
 <a name="contribute"></a>
 

@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-signup browser beatmaker and 8-track WebAudio synthesizer running locally with no uploads, built alongside 5 permanently free Win64 and macOS audio plugins.
 
 ### 屏幕录制
 

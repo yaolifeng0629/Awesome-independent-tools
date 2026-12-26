@@ -379,6 +379,7 @@ Thank you to our sponsors for supporting this project!
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-signup browser beatmaker and 8-track WebAudio synthesizer running locally with no uploads, built alongside 5 permanently free Win64 and macOS audio plugins.
 
 ### Screen Recording
 

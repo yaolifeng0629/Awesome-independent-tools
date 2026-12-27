@@ -423,6 +423,7 @@
 - [Cursor 实战](https://www.youtube.com/@realmckaywrigley/videos) - 一个带着你用 Cursor 从零开始做项目的 Youtube 频道
 - [独立开发者之王”Pieter Levels 的整个研发历程](https://www.youtube.com/watch?v=oFtjKbXKqbg)
 - [72 个全球顶级 AI 信源](https://tidyread.ai/recommended-recipes/ai-reading-list-pro-cn) - 一键订阅 72 个全球顶级 AI 信源，每日自动生成翻译、摘要后的简报推送给你
+- [X破茧](https://xdecocoon.com/) - 按行业浏览 X 长文，查看中英文摘要、收藏数及每日变化
 - [chuhaiqu](https://blogs.chuhaiqu.club/account-open-stats/) - 出海注册公司、银行开户情况汇总表
 - [Gumroad](https://gumroad.com/) - 用于挖掘灵感，了解市场趋势和顾客需求，成为创作和产品开发的重要参考
 - [免费关键字工具网站](https://www.anotherkeywordtool.com/)

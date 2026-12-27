@@ -336,6 +336,7 @@
 - [Cloudflare](https://cloudflare.com)
 - [Namesilo](https://www.namesilo.com) - 自动屏蔽 whois
 - [tld-list](https://tld-list.com/) - 域名购买比价网，比较 54 个注册商的每个域名后缀的价格
+- [domaincheck.best](https://domaincheck.best/) - 免费查询域名是否可注册，并比较 7 个注册商的首年、续费和转入价格，无需注册（部分购买链接含佣金）
 - [Dynadot](https://www.dynadot.com/) - 提供了域名注册和管理、以及邮箱的一站式解决方案
 - [Godaddy](https://www.godaddy.com/zh-sg) - 狗爹，懂的都懂
 - [字节火山引擎](https://www.volcengine.com/product/domain-service) - 国内平台，cn 域名首选平台

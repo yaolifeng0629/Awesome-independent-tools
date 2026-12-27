@@ -287,6 +287,7 @@ Thank you to our sponsors for supporting this project!
 - [Tencent Rabbit Nest](https://txc.qq.com/) - A domestic product feedback platform.
 - [Tawk](https://tawk.to/) - Online customer service.
 - [Public User Feedback Tracker](https://insigh.to/)
+- [CapRounds](https://caprounds.com/) - Collect client annotations on staging sites, manage revision rounds and record sign-off (free plan available).
 
 ### Deployment & Hosting
 

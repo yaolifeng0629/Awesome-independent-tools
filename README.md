@@ -226,6 +226,7 @@
 - [magicui](https://magicui.design/) - 50 多个免费开源动画组件，使用 React、Typescript、Tailwind CSS 和 Framer Motion 构建
 - [通过图形化编辑器轻松创建和自定义各种网页组件](https://tailwind-generator.com/)
 - [一个专门处理数字动画的 React 组件](https://github.com/barvian/number-flow)
+- [Design Context](https://neocortexai.in/design-context) - 从任意网页提取 DESIGN.md 设计规范、颜色/字体 Token 与 Tailwind v4 变量的 Chrome 插件。
 
 ### 原型设计
 

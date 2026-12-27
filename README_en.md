@@ -222,6 +222,7 @@ Thank you to our sponsors for supporting this project!
 - [magicui](https://magicui.design/) - Over 50 free and open-source animated components, built with React, Typescript, Tailwind CSS, and Framer Motion.
 - [Easily create and customize various web components through a graphical editor](https://tailwind-generator.com/)
 - [A React component specifically for number animations](https://github.com/barvian/number-flow)
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md design specs, color/typography tokens, and Tailwind v4 variables from any live website.
 
 ### Prototyping
 

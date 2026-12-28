@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [DSH Explore](https://dshapp.ai/) - Try AI-built web prototypes and 3D scenes for free. Search examples in DeepSeek Harness and draft remix prompts with creator credits on supported projects.
 
 ### Other Tools
 

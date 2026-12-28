@@ -112,6 +112,8 @@ Thank you to our sponsors for supporting this project!
 
 ## Tool List
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 ### Web Framework
 
 - [smart-excel-ai](https://github.com/weijunext/smart-excel-ai) - (Free) Built with Next.js, integrated with login, payment (Lemon Squeezy), and AI features.

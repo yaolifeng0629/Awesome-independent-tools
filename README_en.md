@@ -205,6 +205,7 @@ Thank you to our sponsors for supporting this project!
 - [midday.ai](https://midday.ai/) - Enterprise financial automation, linking major bank statements, automating repetitive accounting tasks, generating financial reports, and invoicing.
 - [hyperui.dev](https://www.hyperui.dev/) - A collection of free Tailwind CSS components.
 - [magicui](https://magicui.design/) - Professional animation components.
+- [Gelatin UI](https://gelatinui.com/) - Preview React components and blocks, then add their source with the shadcn CLI. Includes free and paid items.
 - [TailwindCSS Buttons](https://devdojo.com/tailwindcss/buttons) - A unique collection of TailwindCSS buttons.
 - [tailwindtoolbox](https://www.tailwindtoolbox.com/) - Provides a series of free Tailwind CSS templates, components, and resources.
 - [nextjstemplates](https://nextjstemplates.com/) - Next.js Templates offers a variety of professional templates.

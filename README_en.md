@@ -300,6 +300,7 @@ Thank you to our sponsors for supporting this project!
 - [Zeabur](https://zeabur.com/) - A cloud platform offering one-click deployment and unlimited scaling.
 - [inngest](https://github.com/inngest/inngest) - Inngest is a developer platform that combines event streams, queues, and persistent execution into a single reliability layer.
 - [Sink](https://github.com/ccbikai/Sink) - A simple/fast/secure link shortener with analytics, 100% running on Cloudflare.
+- [NoctHost](https://nocthost.com/nocthost-cloud) - (Paid) Hourly European NVMe cloud servers and multi-cloud VPS platform managing Hetzner, Vultr, DigitalOcean, Linode, OVHcloud, and Cherry Servers from one account, with API, Terraform, and MCP support.
 
 ### Site Management
 

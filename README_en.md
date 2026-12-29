@@ -455,6 +455,7 @@ Thank you to our sponsors for supporting this project!
 
 ### AI Resources
 
+- [Align](https://github.com/kevinflynn0503/align) - (Free Open-Source / Local-First) macOS Apple Silicon workbench that coordinates Claude Code, Codex, OpenCode, and 8 other local coding CLIs across isolated Git worktrees using `.work/nodes.yaml`, a unified `Needs you` queue, and candidate diff review before merge (`$0`, Apache-2.0 original code, `~156 MB` Apple-notarized DMG).
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
 
 ### Other Tools

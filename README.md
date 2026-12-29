@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [Amazon VAT Invoice Auditor](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=yaolifeng_indietools_20261229) - 欧英亚马逊卖家与代账会计师本地优先 Chrome 扩展，100% 浏览器内零上传解析 B2B/B2C 税票、缺失增值税号与德国 E-Rechnung/UK MTD 校验，附带 [FY2026 会计师签字审计底稿与 Xero/DATEV 记账桥接套件](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)
 
 <a name="contribute"></a>
 

@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Amazon VAT Invoice Auditor](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=yaolifeng_indietools_20261229) - Local-first Chrome extension for EU/UK Amazon sellers and bookkeepers with 100% in-browser zero-upload B2B/B2C VAT invoice parsing, missing VAT ID checks, and Germany E-Rechnung/UK MTD validation, plus the [FY2026 Accountant Sign-Off Audit Workpaper & Xero/DATEV Bridge Kit](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)
 
 <a name="contribute"></a>
 

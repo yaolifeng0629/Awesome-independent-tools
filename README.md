@@ -389,6 +389,7 @@
 - [MediaGo](https://github.com/caorushizi/mediago) - m3u8 视频在线提取工具
 - [igly.ai](https://igly.ai) - AI 图像编辑平台 背景移除、AI 填充、图片放大、智能修图
 - [this free browser-based audio remover](https://remove-audio.com) - Free in-browser tool to strip audio from MP4/MOV/WEBM. Local FFmpeg.wasm, no uploads.
+- [PhotoToLaser](https://www.phototolaser.com) - 免费 100% 浏览器端激光雕刻照片准备工具，支持 1-bit Jarvis 抖动、黑板岩/氧化铝自动反相与 16-bit 3D 浮雕深度图生成（本地 Canvas 计算、零上传）
 
 ### 屏幕录制
 

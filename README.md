@@ -437,6 +437,8 @@
 
 ### 产品发布
 
+- [RankInPublic](https://rankinpublic.xyz/agents) - DR 55 独立开发者产品发布与周榜平台，免费提交，支持零认证 Agent API (`POST /api/agent/submit`) 与远程 MCP (`https://rankinpublic.xyz/api/mcp`)，加徽章或社媒提及即可免费解锁永久 dofollow 外链。
+
 - [PoweredByAI](https://poweredbyai.app/) - 免费提交产品
 - [Pinterest](https://www.pinterest.com) - 发布的视频可能会被 Google 收录且免
   费

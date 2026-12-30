@@ -427,6 +427,7 @@ Thank you to our sponsors for supporting this project!
 
 ### Product Release
 
+- [Altworthy](https://altworthy.com/submit) - Submit independent software for free so people moving away from Big Tech can compare prices and ownership.
 - [PoweredByAI](https://poweredbyai.app/) - Free product submission.
 - [Pinterest](https://www.pinterest.com) - Videos posted may be indexed by Google for free.
 - [Indie Hackers](https://www.indiehackers.com/) - A community platform connecting developers to share strategies and revenue data behind their companies and side projects.

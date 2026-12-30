@@ -437,6 +437,7 @@
 
 ### 产品发布
 
+- [Altworthy](https://altworthy.com/submit) - 独立开发者可免费提交产品，方便想换掉科技巨头旗下应用的用户按价格和所有权比较同类工具。
 - [PoweredByAI](https://poweredbyai.app/) - 免费提交产品
 - [Pinterest](https://www.pinterest.com) - 发布的视频可能会被 Google 收录且免
   费

@@ -456,6 +456,7 @@ Thank you to our sponsors for supporting this project!
 ### AI Resources
 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0, open-source/self-hosted) Multi-agent orchestrator that runs Claude Code, Codex CLI, Gemini CLI, OpenHands, Cursor, Aider, and 31 other CLI coding agents in parallel git worktrees. Deterministic Python scheduler, file-based state, MCP server, quality gates, cost tracking.
+- [Songguo Board](https://songguo.lzkz.top/) - Local-first creator analytics dashboard and silent draft syndication workspace across 7 platforms (WeChat Official Accounts, Xiaohongshu, Bilibili, Douyin, WeChat Channels, X, YouTube) with viral detection, AI reviews, [20-channel article & 6-platform video draft syndication](https://songguo.lzkz.top/distribute), a free zero-login [WeChat Markdown formatter](https://songguo.lzkz.top/tools/wechat-formatter), and open-source CLI/MCP ([GitHub](https://github.com/co-pine/songguo)).
 
 ### Other Tools
 

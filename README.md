@@ -474,6 +474,7 @@
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - (Apache 2.0 开源/自部署) 多 Agent 编排器，协调 Claude Code、Codex CLI、Gemini CLI、OpenHands、Cursor、Aider 等 37 个 CLI 编程 Agent 在并行 git worktree 中工作。确定性 Python 调度器（编排零 LLM token），文件状态、MCP server、质量门、成本追踪。
 
 ### 其他工具
+- [Crisplo & AdPack](https://crisplo.com/) - 面向出海电商与独立开发者的纯浏览器本地免费工具矩阵（ROAS/CPM 计算器、Meta 广告安全区检测、320 条 DTC 钩子库及公开广告库本地简报导出）。
 
 - [黑苹果软件园](https://mackext.com/)
 - [截图工具](https://www.snipaste.com/)

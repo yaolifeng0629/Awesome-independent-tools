@@ -379,6 +379,7 @@ Thank you to our sponsors for supporting this project!
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
+- [APEXER Free E-commerce & Cross-border Toolbox](https://apexerai.com/free-tools) - (Free) 7 no-login, zero-upload, browser-local image and 9:16 short-video preflight tools (white-background RGB 255 check, batch white-padding ZIP, text-avoiding slicing of long detail-page images, PNG white-fringe check, XMP/ICC/EXIF-related checks, aligned with the MIT open-source preflight spec).
 
 ### Screen Recording
 

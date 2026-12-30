@@ -445,6 +445,7 @@
 - [流光卡片](https://fireflycard.shushiai.com/en) - 一款文字排版海报生成推广工具
 - [在线英文签名](https://codepen.io/kiranpate1/full/ExBpaeW)
 - [AdsDog](https://adsdog.ai/) - 通过一个 URL 就可以由 AI 生成高质量的数字人广告宣传视频
+- [Nolyn 商品视频生成器](https://www.nolyn.ai/ai-product-video-generator) - 参考已有 TikTok 商品短片的结构，用自己的商品照片制作短视频广告。
 - [High Paying Affiliate Programs](https://highpayingaffiliateprograms.com/) - 帮助市场人员在推广这些项目, 佣金基本上都是 30% 以上
 - [Product Hunt 冲榜前三攻略](https://mp.weixin.qq.com/s/Nlth1disb61qyK722x5C_A)
 - [310 个网站小众点的网站宣传自己的产品](https://x.com/lxfater/status/1866339428773572992)

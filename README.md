@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [TallyDiff](https://tallydiff-lite.stirringquince16.chatgpt.site/shopify-jiesuan-pdf) - 在浏览器本地核对 Shopify Payments 交易 CSV，每个结算编号对应一份 PDF，单份导出免费。
 
 <a name="contribute"></a>
 

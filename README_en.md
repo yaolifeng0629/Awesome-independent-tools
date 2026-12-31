@@ -434,6 +434,7 @@ Thank you to our sponsors for supporting this project!
 - [Flowing Light Card](https://fireflycard.shushiai.com/en) - A text typography poster generation and promotion tool.
 - [Online English Signature](https://codepen.io/kiranpate1/full/ExBpaeW)
 - [AdsDog](https://adsdog.ai/) - Generate high-quality digital human promotional videos with AI from a single URL.
+- [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=directory&t=thread1) - Check which searches a Google Ads negative keyword would block under broad, phrase, and exact match. Free examples. Full custom results require an email address.
 - [High Paying Affiliate Programs](https://highpayingaffiliateprograms.com/) - Helps marketers promote these programs, with commissions typically over 30%.
 - [Product Hunt Top 3 Strategy](https://mp.weixin.qq.com/s/Nlth1disb61qyK722x5C_A)
 - [310 Niche Websites to Promote Your Product](https://x.com/lxfater/status/1866339428773572992)

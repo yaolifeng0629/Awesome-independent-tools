@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [Bookpane for Google Forms](https://addons.greatwork.company/forms-appointments) - Let people book appointments in your Google Form. Times come from your open hours and calendar, and bookings land on your calendar. 14-day trial, then $59 a year or $9.99 a month, shown up front.
 
 <a name="contribute"></a>
 

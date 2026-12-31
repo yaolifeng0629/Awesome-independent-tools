@@ -408,6 +408,7 @@ Thank you to our sponsors for supporting this project!
 - [Toolify.ai](https://www.toolify.ai/) - Easily discover and understand the hottest AI applications and services, helping you stay on top of AI trends and uncover potential business opportunities.
 - [List of Chinese Independent Developer Projects](https://github.com/1c7/chinese-independent-developer) - A list of Chinese independent developer projects.
 - [List of Chinese Independent Developer Projects - Programmer Edition](https://github.com/1c7/chinese-independent-developer/blob/master/README-Programmer-Edition.md) - A list of Chinese independent developer projects.
+- [CID Insights](https://cidinsight.cn/en/) - Structured research workbench across 4,805 Chinese indie developer projects with 50 interactive charts and dual-perspective project profiles.
 - [Semrush](https://www.semrush.com/) - A powerful keyword research tool.
 - [TrendingKeywords](https://trendingkeywords.net/) - A powerful keyword trend analysis tool for discovering upcoming hot keywords.
 - [Cursor in Action](https://www.youtube.com/@realmckaywrigley/videos) - A YouTube channel guiding you through projects from scratch using Cursor.

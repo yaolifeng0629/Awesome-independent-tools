@@ -418,6 +418,7 @@
 - [Toolify.ai](https://www.toolify.ai/) - 轻松发现和了解当下最火热的 AI 应用和服务，帮助你把握 AI 发展趋势，发现潜在的商机
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer) - 中国独立开发者项目列表
 - [中国独立开发者项目列表-程序员版](https://github.com/1c7/chinese-independent-developer/blob/master/README-Programmer-Edition.md) - 中国独立开发者项目列表
+- [CID Insights（中国独立开发者洞察）](https://cidinsight.cn/) - 基于 4,805 个中国独立开发项目的产品方向、技术选型与商业化统计研究站（含 50 张交互图表与按具体痛点检索竞品）
 - [Semrush](https://www.semrush.com/) - 一款功能强大的关键词研究工具
 - [TrendingKeywords ](https://trendingkeywords.net/) - 一个强大的关键词趋势分析工具，用于发现即将爆发的热门关键词
 - [Cursor 实战](https://www.youtube.com/@realmckaywrigley/videos) - 一个带着你用 Cursor 从零开始做项目的 Youtube 频道

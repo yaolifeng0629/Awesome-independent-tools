@@ -379,6 +379,7 @@ Thank you to our sponsors for supporting this project!
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Offline Windows desktop tool that extracts 192 kbps MP3 audio from videos in batch and offers an optional trim-before-extract editor (MIT, open source).
 
 ### Screen Recording
 

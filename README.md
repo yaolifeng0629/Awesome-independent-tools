@@ -291,6 +291,8 @@
 - [腾讯兔小巢](https://txc.qq.com/) - 国内产品反馈平台
 - [Tawk](https://tawk.to/) - 在线客服
 - [公共用户反馈跟踪器](https://insigh.to/)
+- [ChatPine](https://chatpine.com/) - 按帮助文档回答访客问题，需要人工时保留对话记录并转接客服
+- [FormPine](https://formpine.com/) - 从问题清单生成可编辑的反馈表，支持附件上传和 CSV 导出
 
 ### 部署与托管
 

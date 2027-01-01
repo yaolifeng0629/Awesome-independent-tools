@@ -477,7 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
-- [Otter Ledger](https://otter-books-app.apps.grok.bot) - Local-first multi-chain USDC/USDT invoice reconciliation and bookkeeping tool for freelancers, matching stablecoin receipts across Base, Ethereum, Arbitrum, Optimism, Polygon, and Solana with invoices and exporting PDF/CSV/Excel records; ledger data is stored locally in browser IndexedDB (on-chain sync and FX lookups connect to third-party RPC and price APIs); free demo and 3 formal invoices, Pro lifetime 5.99 USDC.
+- [Otter Ledger](https://otter-books-app.apps.grok.bot) - Local-first multi-chain USDC/USDT invoice reconciliation and bookkeeping tool for freelancers, matching stablecoin receipts across Base, Ethereum, Arbitrum, Optimism, Polygon, and Solana with invoices and exporting PDF/CSV/Excel records; ledger data is stored locally in browser IndexedDB (on-chain sync and FX lookups connect to third-party RPC and price APIs); free demo and 3 formal invoices, Pro lifetime 5.99 USDC on Base.
 
 <a name="contribute"></a>
 

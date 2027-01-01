@@ -379,6 +379,7 @@ Thank you to our sponsors for supporting this project!
 - [Upscayl Upscayl](https://github.com/upscayl/upscayl) - A free and open-source AI image upscaler.
 - [Video to GIF](https://ezgif.com/video-to-gif)
 - [MediaGo](https://github.com/caorushizi/mediago) - An online m3u8 video extraction tool.
+- [LightCanvas AI](https://lightcanvasai.com/en/) - Free AI image generator with transparent PNG export. No sign-up or watermark.
 
 ### Screen Recording
 

@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [Otter Ledger](https://otter-books-app.apps.grok.bot) - 面向收 USDC/USDT 的自由职业者的本地优先对账工具，把 Base、以太坊、Arbitrum、Optimism、Polygon、Solana 上的稳定币到账与发票匹配，可导出 PDF、CSV、Excel；账本数据保存在浏览器本地 IndexedDB（链上同步与汇率查询连接第三方 RPC 与价格 API）；免费可用演示和 3 张正式发票，Pro 终身 5.99 USDC（Base 链）。
 
 <a name="contribute"></a>
 

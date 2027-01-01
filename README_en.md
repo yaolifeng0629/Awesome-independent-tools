@@ -287,6 +287,8 @@ Thank you to our sponsors for supporting this project!
 - [Tencent Rabbit Nest](https://txc.qq.com/) - A domestic product feedback platform.
 - [Tawk](https://tawk.to/) - Online customer service.
 - [Public User Feedback Tracker](https://insigh.to/)
+- [ChatPine](https://chatpine.com/) - Answer questions from help pages and hand off the conversation history to a teammate.
+- [FormPine](https://formpine.com/) - Turn a list of questions into a feedback form with file uploads and CSV export.
 
 ### Deployment & Hosting
 

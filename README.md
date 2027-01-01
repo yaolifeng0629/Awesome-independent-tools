@@ -348,6 +348,7 @@
 - [Astro Starlight](https://starlight.astro.build/) - Astro 框架的文档主题站点
 - [mintlify](https://mintlify.com/) - 轻松获取产品文档
 - [Docusaurus](https://github.com/facebook/docusaurus) - 易于维护的开源文档网站
+- [CivicReflow](https://civicreflow.crisplo.com) - 100% 浏览器本地零上传 PDF 无障碍结构分诊、CSV 账本导出与单栏语义 HTML5 重排工作台（核心分诊免费）
 
 ### 协议生成
 

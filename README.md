@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [ShinkokuSnap 日本インボイス・消費税按分ツール](https://moretea-lab.tech/tools/jp-invoice-tnumber-tax-split/) - 免费浏览器端日本确定申告/インボイス T番号校验、8%/10% 税率按分与经过措置计算工具，无需注册，本地计算。
 
 <a name="contribute"></a>
 

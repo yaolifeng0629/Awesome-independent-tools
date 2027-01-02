@@ -493,6 +493,7 @@
 - [制作一个基于 API 的工具来拍摄网站快照](https://screenshotone.com/)
 - [Cursor V0 开发步骤](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor 规则使用指南](https://cursor.directory/)
+- [AI Make Money 接单报价计算器](https://aimakemoney.io/zh/tools/freelance-rate-calculator?project=flow#project-quote) - 按工时、成本和平台费计算追加修改的报价，生成可下载的客户报价单
 
 <a name="contribute"></a>
 

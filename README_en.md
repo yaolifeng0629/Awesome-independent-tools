@@ -386,6 +386,7 @@ Thank you to our sponsors for supporting this project!
 - [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) - A multifunctional, lightweight, high-performance open-source macOS screen recording tool.
 - [screenity](https://github.com/alyssaxuu/screenity) - An open-source screen recording and annotation tool, privacy-protected with no usage restrictions.
 - [focusee](https://gemoo.com/focusee/) - A one-stop platform simplifying video creation, editing, and sharing, allowing everyone to create and share their ideas in minutes.
+- [Cotton](https://www.heycotton.app/screen-recording) - Chrome extension that removes stumbles and hides private details in screen recordings, then makes a version for each person.
 
 ### URL Shortener
 

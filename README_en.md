@@ -349,6 +349,7 @@ Thank you to our sponsors for supporting this project!
 - [TermsFeed](https://www.termsfeed.com/) - An automatic generator for privacy policies and terms & conditions.
 - [Termly](https://termly.io/products/privacy-policy-generator/) - An automatic generator for privacy policies and terms & conditions.
 - [Open Source License Selector](https://open-source-license-chooser.toolsnav.top/zh/)
+- [footer.page](https://footer.page) - Generates and hosts privacy policies, terms, support pages, account deletion pages and /app-ads.txt for iOS / Android apps, with automatic English/Chinese switching; free for 1 app
 
 ### Icon Resources
 

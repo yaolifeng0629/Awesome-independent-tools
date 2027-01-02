@@ -284,6 +284,7 @@
 - [Google Search Console](https://search.google.com/search-console/about) - Google Search Console 是一个强大的免费工具，帮助站长优化网站在 Google 搜索中的表现
 - [Microsoft Clarity](https://clarity.microsoft.com/) - 一款优秀的网站用户体验分析工具、流量分析工具
 - [AITDK SEO Extension](https://aitdk.com/zh/extension) - 一款多功能浏览器扩展，旨在提供全面的网站分析
+- [Verpeak](https://verpeak.com/) - AI 搜索可见性（GEO）与 AI 爬虫审计平台，提供免费 42 个 AI 爬虫检测器、llms.txt 生成器及多引擎品牌引用追踪。
 - [Google AdSense 替代品，并且展示了替代平台的发布商数量、广告主数量和月访问量等](https://googleadsensealternatives.com/)
 
 ### 在线客服和反馈服务

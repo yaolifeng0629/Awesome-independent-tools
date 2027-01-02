@@ -477,6 +477,7 @@ Thank you to our sponsors for supporting this project!
 - [Create an API-based tool to take website snapshots](https://screenshotone.com/)
 - [Cursor V0 Development Steps](https://x.com/aiwarts/status/1839986188255670602)
 - [Cursor Rules Usage Guide](https://cursor.directory/)
+- [AI Make Money Freelance Quote Calculator](https://aimakemoney.io/tools/freelance-rate-calculator?project=flow#project-quote) - Price an extra revision based on time, expenses and platform fees, then download a client quote.
 
 <a name="contribute"></a>
 

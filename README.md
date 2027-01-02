@@ -495,6 +495,7 @@
 - [Cursor 规则使用指南](https://cursor.directory/)
 
 <a name="contribute"></a>
+- [FineDot](https://finedot.app/zh/) - 面向 Apple Silicon 双 Mac 用户的原生远程桌面（macOS 15+），支持 4:2:2 10-bit 清晰文字、最高 120 Hz 顺滑滚屏、原生输入法切换与局域网/Tailscale 端到端直连（无云中继；被控端永久免费，控制端 14 活跃天试用，买断制 $24/$59）
 
 ## 如何贡献
 

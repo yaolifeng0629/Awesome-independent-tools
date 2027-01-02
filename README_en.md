@@ -479,6 +479,7 @@ Thank you to our sponsors for supporting this project!
 - [Cursor Rules Usage Guide](https://cursor.directory/)
 
 <a name="contribute"></a>
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, selectable native IME, and direct end-to-end encrypted LAN/Tailscale sessions with no cloud relay (unlimited free hosts, 14 active-day trial, one-time $24/$59)
 
 ## How to Contribute
 

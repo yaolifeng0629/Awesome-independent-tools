@@ -280,6 +280,7 @@ Thank you to our sponsors for supporting this project!
 - [Google Search Console](https://search.google.com/search-console/about) - A powerful free tool by Google to help webmasters optimize their site's performance in Google search.
 - [Microsoft Clarity](https://clarity.microsoft.com/) - An excellent website user experience and traffic analysis tool.
 - [AITDK SEO Extension](https://aitdk.com/zh/extension) - A multifunctional browser extension designed to provide comprehensive website analysis.
+- [Verpeak](https://verpeak.com/) - AI search visibility (GEO) and crawler readiness platform with free 42-bot crawler checker, llms.txt generator, and multi-engine brand citation tracking.
 - [Google AdSense alternatives, showing the number of publishers, advertisers, and monthly visits of alternative platforms](https://googleadsensealternatives.com/)
 
 ### Customer Service & Feedback

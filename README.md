@@ -357,6 +357,7 @@
 - [TermsFeed](https://www.termsfeed.com/) - 隐私协议（Privacy Policy）和使用协议（Terms and Conditions）自动生成工具
 - [Termly](https://termly.io/products/privacy-policy-generator/) - 隐私协议（Privacy Policy）和使用协议（Terms and Conditions）自动生成工具
 - [开源许可证选择器](https://open-source-license-chooser.toolsnav.top/zh/)
+- [footer.page](https://footer.page) - 为 iOS / Android 应用生成并托管隐私政策、用户协议、技术支持页、账号注销页和 /app-ads.txt，支持中英文自动切换；免费支持 1 个应用
 
 ### 图标资源
 
